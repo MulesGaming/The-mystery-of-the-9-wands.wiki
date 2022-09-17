@@ -1,1 +1,1 @@
-Mules Gaming is the creator of The Mystery of the 9 Wands. He has  website and YouTube channel. Visit mulesgaming.com for info.
+Mules Gaming is the creator of The Mystery of the 9 Wands. He has  website and YouTube channel. Visit [mulesgaming.com](https://www.mulesgaming.com) for info.
